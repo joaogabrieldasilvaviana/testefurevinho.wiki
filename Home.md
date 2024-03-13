@@ -1,0 +1,1 @@
+![cris.jpg](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.infomoney.com.br%2Fcarreira%2F11-coisas-sobre-a-vida-financeira-de-cristiano-ronaldo-o-melhor-do-mundo%2F&psig=AOvVaw3HUCNgsaGma4aHpJ1Q-9_p&ust=1710454355895000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCNj0npWh8oQDFQAAAAAdAAAAABAD)Welcome to the testefurevinho wiki!
